@@ -12,6 +12,11 @@ const allApplicationRoutes = [
     path: "/profile",
     component: Profile,
   },
+  {
+    key: "createNewBuild",
+    path: "/builds/new",
+    component: Profile,
+  },
 ];
 
 export default allApplicationRoutes;
